@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there 👋, I am Kuhle
 
 <!--
 **3lsentone/3lsenTone** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I'm an aspiring <strong>Security Operation Center (SOC) Analyst</strong> currently developing my knowledge and practical skills in cybersecurity.
+I have a profound interest in <strong>Blue Team operations, Security Monitoring, Threat Detection, Incident Response, and Log Analysis</strong>.
+
+I am currently on a learning journey, combining theoretical knowledge with hands-on labs, cybersecurity challenges, and practical exercises
+through platforms such as <strong>TryHackMe</strong> and <strong>OverTheWire</strong>.
+
+My objective is to build a strong foundation in defense security, develop practical investigation skills, and eventually pursue a career as a
+SOC Analyst.
