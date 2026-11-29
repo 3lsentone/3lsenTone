@@ -188,21 +188,10 @@
     </tr>
     <tr>
       <td>
-        0 -> 1
+        9 -> 10
       </td>
       <td>
-        SSH connection and authentication
-      </td>
-      <td>
-        Complete
-      </td>
-    </tr>
-    <tr>
-      <td>
-        0 -> 1
-      </td>
-      <td>
-        SSH connection and authentication
+        Extracting human-readable strings
       </td>
       <td>
         Complete
@@ -210,21 +199,10 @@
     </tr>
     <tr>
       <td>
-        0 -> 1
+        10 -> 11
       </td>
       <td>
-        SSH connection and authentication
-      </td>
-      <td>
-        Complete
-      </td>
-    </tr>
-    <tr>
-      <td>
-        0 -> 1
-      </td>
-      <td>
-        SSH connection and authentication
+        Base64 encoding and decoding
       </td>
       <td>
         Complete
@@ -232,10 +210,10 @@
     </tr>
     <tr>
       <td>
-        0 -> 1
+        11 -> 12
       </td>
       <td>
-        SSH connection and authentication
+        ROT13 and character transformation
       </td>
       <td>
         Complete
@@ -243,13 +221,35 @@
     </tr>
     <tr>
       <td>
-        0 -> 1
+        12 -> 13
       </td>
       <td>
-        SSH connection and authentication
+        Hexdump r/everting and file compression
       </td>
       <td>
         Complete
+      </td>
+    </tr>
+    <tr>
+      <td>
+        13 -> 14
+      </td>
+      <td>
+        SSH login using RSA private key
+      </td>
+      <td>
+        Complete
+      </td>
+    </tr>
+    <tr>
+      <td>
+        14 -> 15
+      </td>
+      <td>
+        ....
+      </td>
+      <td>
+        In progress
       </td>
     </tr>
   </tbody>
