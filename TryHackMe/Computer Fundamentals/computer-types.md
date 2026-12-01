@@ -144,6 +144,7 @@
   Some day-to-day devices we use are not considered to be computers, though in reality they are. 
   Tabulated below are such devices where each type is given together with its description and example.
 </p>
+
 <table>
   <thead>
     <tr>
@@ -163,8 +164,6 @@
       <td>
         Smartphone
       </td>
-    </tr>
-    <tr>
       <td>
         Pocket-sized computer optimized for battery life and connectivity
       </td>
@@ -173,11 +172,52 @@
       </td>
     </tr>
     <tr>
+      <td>
+        Tablet
+      </td>
+      <td>
+        Touch-first computer with larger screen
+      </td>
+      <<td>
+        iPad, drawing tablet
+      </td>
     </tr>
     <tr>
       <td>
-        Tablet
+        IoT device
+      </td>
+      <td>
+        Network-connected device with a single purpose
+      </td>
+      <td>
+        Thermostat, smart doorbell, fitness tracker
+      </td>
+    </tr>
+    <tr>
+      <td>
+        Embedded computer
+      </td>
+      <td>
+        Computer built into another device
+      </td>
+      <td>
+        Coffee maker controller, automatic door sensor, lamp dimmer chip
       </td>
     </tr>
   </tbody>
 </table>
+<p>
+  <strong>IoT vs Embedded:</strong> Both can be small and single-purpose. The difference is connectivity. IoT devices 
+  connect to a network to report data or receive commands. Embedded computers might not connect to anything; they do 
+  their job inside the machine, often for years without anyone knowing they exist.
+</p>
+<h3>
+  Computer design trade-off
+</h3>
+<p>
+  Every design is a trade off, there is no perfect machine, but the right machine for the right job.
+</p>
+<p>
+  <strong>Mobility costs power.</strong> Smaller, portable computers must sacrifice sustained performance, Reliability 
+  costs money. Servers and critical systems use redundancy, such as extra power supplies and disks, to avoid failure.
+</p>
