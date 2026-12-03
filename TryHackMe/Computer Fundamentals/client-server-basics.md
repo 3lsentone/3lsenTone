@@ -153,7 +153,20 @@
     TRACE
   </li>
 </ul>
-
+<h4>
+  GET Command
+</h4>
+<p>
+  Method used to retrieve a resource from a web server. E.g., GET https://tryhackme.com/index.php. This request retrieves the TryHackMe website's homepage.
+</p>
 <P>
-  
+  When the command is typed in the browser (client), the browser constructs a message behind the scenes using the information you prided and other fields 
+  defined by HTTP specifications. The web server receives the request, it sends the response to the browser containing the status code for the response 
+  indicating the type of response, and the requested information.
 </P>
+  When the server responds, the response is divided into two parts, the Header which contains the response meta-data, and the response body that contains 
+  the requested contents.
+</P>
+<p>
+  These details about the request and response could be viewed on the web browser, by viewing the developer tools (inspect or F12), under 'Network' tab.
+</p>
