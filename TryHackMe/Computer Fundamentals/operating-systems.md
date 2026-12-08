@@ -264,3 +264,81 @@
     </tr>
   </tbody>
 </table>
+<h2>
+  Families of Operating Systems
+</h2>
+<h3>
+  Desktop
+</h3>
+<ul>
+  <li>
+    <strong>Windows :</strong>Most widely used operating system on personal 
+    computers
+  </li>
+  <li>
+    <strong>macOS :</strong> Apple's desktop OS, known for its polished GUI 
+    and integration with other Apple devices <i>Sonoma (14), Sequoia (15), 
+    Tahoe (26)</i>     
+  </li>
+  <li>
+    <strong>Linux: </strong>Not a single OS but a family of open-source 
+    operating systems called distributions <i>Ubuntu, Debian, Fedora</i>
+  </li>
+</ul>
+<h3>
+  Server
+</h3>
+<ul>
+  <li>
+    <strong>Windows: </strong>Used in large networks, data centers, and 
+    corporate environments
+  </li>
+  <li>
+    <strong>Linux: </strong> The vast majority of servers, trusted for 
+    reliability and open-source nature <i>Ubuntu Server, Debian, CentOS, 
+      Red Hat</i>
+  </li>
+  <li>
+    <strong>Unix: </strong>Large enterprises, finance, telecom, government 
+    <i>IBM AIX, Oracle Solaris</i>
+  </li>
+</ul>
+<h3>
+  Mobile
+</h3>
+<ul>
+  <li>
+    <strong>Android :</strong>The most widely used mobile OS running on phones, 
+    tablets, and smart devices
+  </li>
+  <li>
+    <strong>iOS :</strong>Apple's mobile OS for iPhones, iPads, and other devices
+  </li>
+</ul>
+<h3>
+  Embedded and IoT Devices
+</h3>
+<ul>
+  <li>
+    <strong>Embedded Linux: </strong>Specialized OS built into devices with 
+    dedicated functions <i>OpenWrt, Ubuntu Core, Yocto Project</i>
+  </li>
+  <li>
+    <strong>Real-Time OS: </strong>Designed for apps where tasks need guaranteed 
+    response times (aircraft controls) <i>FreeRTOS, VxWorks, QNX</i>
+  </li>
+</ul>
+<h3>
+  Virtual and Cloud
+</h3>
+<ul>
+  <li>
+    <strong>Cloud/VM :</strong>Massive data centers that host websites, apps, and 
+    streaming services <i>Ubuntu LTS, Amazon Linux, Rocky Linux</i>
+  </li>
+  <li>
+    <strong>Container-optimized :</strong>Lightweight alternatives to VMs that 
+    package just the app and its dependencies <i>Alpine Linux, Bottlerocket AWS, 
+    Flatcar Linux</i>
+  </li>
+</ul>
