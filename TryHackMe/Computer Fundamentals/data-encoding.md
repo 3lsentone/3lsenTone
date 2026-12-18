@@ -170,3 +170,43 @@
   computer using ASCII encoding reads <strong>41</strong> it will display 
   <strong>A</strong> on the screen.
 </p>
+<p>
+  It can also be noted that each character has its own ASCII code. Not every 
+  code is a printable character. Code 0 to 31 and code 127 are <strong>control
+   characters</strong>. They tell a device to do something, such as start a new 
+  line, instead of printing a symbol. Control characters go by short 
+  abbreviations, e.g., LF (line feed)
+</p>
+<h3>
+  Sample Scenario
+</h3>
+<p>
+  When you create a file, type <q>TryHackMe</q>, and save it as <q>file.txt</q>, 
+  how will the file look on the bit level?
+</p>
+<p>
+  Assuming that the storage is ASCII encoded bit by bit, you would see the 
+  following
+</p>
+<code>
+  01010100 01110010 01111001 01001000 01100001 01100011 01101011 01001101 
+  01100101 00001010
+</code>
+<p>
+  This is not human-readable. These are the exact binary representations of all 
+  the letters in <q>TryHackMe</q> followed by a new line. When you open this 
+  file in your file editor, the file editor will read these bits and display 
+  the following: <code>T r y H a c h M e \n</code>; the <q>\n</q> is for a new 
+  line that you get when you press enter key.
+</p>
+<p>
+  This when converted into hexadecimal would read <code>54 72 79 48 61 63 6b 4d 
+    65 0a</code>.
+</p>
+<p>
+  On the octal base, this would read as follows: <code>124 162 171 110 143 153 
+    115 145 012</code>.
+</p>
+<p>
+  In decimal bytes it would read: <code>84 114 121 72 97 99 107 77 101 10</code>
+</p>
