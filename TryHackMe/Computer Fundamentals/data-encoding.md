@@ -196,7 +196,7 @@
   This is not human-readable. These are the exact binary representations of all 
   the letters in <q>TryHackMe</q> followed by a new line. When you open this 
   file in your file editor, the file editor will read these bits and display 
-  the following: <code>T r y H a c h M e \n</code>; the <q>\n</q> is for a new 
+  the following: <code>T r y H a c k M e \n</code>; the <q>\n</q> is for a new 
   line that you get when you press enter key.
 </p>
 <p>
@@ -209,4 +209,105 @@
 </p>
 <p>
   In decimal bytes it would read: <code>84 114 121 72 97 99 107 77 101 10</code>
+</p>
+<p>
+  ASCII provided a way of translating the American English, and seven bits were 
+  initially enough for that, but to compensate for European languages, the 
+  eighth bit was added. With the eighth bit there are 128 more characters to 
+  cover. However, the reality is more challenging, the 128 more characters are 
+  not enough to cover all the letters of the European languages. In an attempt 
+  resolve this, the ISO/EEC 8859 Series created several standards; each standard 
+  covered a set of languages:
+</p>
+<ul>
+  <li>
+    <strong>ISO-88959-1 (Latin-1)</strong>: Covered <strong>Western Europe 
+      languages</strong>
+  </li>
+  <li>
+    <strong>ISO-88959-2 (Latin-2)</strong>: Covered <strong>Central/Eastern 
+      Europe languages</strong>
+  </li>
+</ul>
+<p>
+  The issue is that if a document was saved using ISO-8859-1 and later read and 
+  displayed using ISO-8859-2, non-English letters are likely to be displayed 
+  differently. It is therefore imperative that the document be read with the 
+  same encoding used for creating and saving it.
+</p>
+<h2>
+  Unicode
+</h2>
+<p>
+  Arabic language needs more than <strong>250</strong> letters to cover its 
+  various ligatures and diacritics. The number escalates rapidly when 
+  considering Japanese and Chines, with <strong>2136 Japanese logographic
+  characters</strong> and around <strong>8000 Chines characters</strong> 
+  recognized. In all of this, emojis still have to be considered.
+</p>
+<p>
+  It is nonetheless of primary importance that the sender and the recipient 
+  use the same encoding to establish understanding. This is where unicode 
+  comes in.
+</p>
+<p>
+  Unicode is a universal character encoding standard. It assign unique code 
+  points to characters from all modern and historical writing systems 
+  worldwide. It supports the interchange, processing, and display of text in 
+  diverse languages. It prevents the necessity of picking a specific encoding 
+  standard that is compatible with the language that might be used. This also 
+  make it easy to use different languages in a single file or message.
+</p>
+<p>
+  Unicode is a character set standard that assigns a unique number to every 
+  character across all languages:
+</p>
+<ul>
+  <li>
+    U+0041 = Latin <q>A</q>
+  </li>
+  <li>
+    U+03A9 = Greek <q>omega</q>
+  </li>
+  <li>
+    U+3242 = Japanese Hiragana 
+  </li>
+</ul>
+<p>
+  Unicode 17.0 is currently the latest version of the <strong>Unicode Standard
+  </strong>, and it defines close to <strong>157 thousand</strong> characters, 
+  almost <strong>4000</strong> of them are emojis.
+</p>
+<h2>
+  UTF-8, UTF-16, UTF-32
+</h2>
+<p>
+  These will be discussed on their own dedicated class in more depth, however, 
+  here they are discussed briefly.
+</p>
+<h3>
+  UTF-8
+</h3>
+<p>
+  It is common on the modern web. It encodes Unicode points into 1 to 4 bytes 
+  dynamically. Meaning it decides on the number of bytes based on the character 
+  complexity. ASCII characters (<strong>U+0000 to U+007F</strong>) use exactly 
+  1 byte, identical to the original ASCII, ensuring seamless backward 
+  compatibility. Non-ASCII characters like omega-symbol (U+03A9) use 2 bytes, 
+  while most Chinese and Japanese characters use 3 bytes, and emojis use 4 
+  bytes. This dynamic byte allocation allows the covering of unicode standard 
+  without wasting bytes.
+</p>
+<h3>
+  UTF-16
+</h3>
+<p>
+  It dynamically uses 2 to 4 bytes per character. It is mostly used for 
+  characters like Chinese Hanzi, Latin, Cyrillic, emojis, ancient scripting.
+</p>
+<h3>
+  UTF-32
+</h3>
+<p>
+  Simplest but most wasteful; every unicode point uses exactly 4 bytes.
 </p>
