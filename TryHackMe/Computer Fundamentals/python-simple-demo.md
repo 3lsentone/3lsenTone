@@ -6,7 +6,9 @@
 </h2>
 <p>
   This room explores Python programming language. Python programming 
-  language is a high-level general-purpose programming language.
+  language is a high-level general-purpose programming language. Any 
+  Python script must be saved with a <q>.py</q> file extension or 
+  signature.
 </p>
 <p>
   This room introduces python in the context of variables, conditional 
@@ -66,4 +68,93 @@
 <code>
   print("Guess the secret number by picking any number between 1 - 
   20")
+</code>
+<p>
+  The above code achieves the following:
+</p>
+<ul>
+  <li>
+    Generates a random number from 1 to 20 using 
+    <strong>random.randint()</strong> and assigns it to 
+    <strong>secrete</strong> variable.
+  </li>
+  <li>
+    Declares and initializes the two variable <strong>tries</strong> 
+    and <strong>guess</strong> to 0.
+  </li>
+  <li>
+    Displays a message for the user to know that a random number has 
+    been selected.
+  </li>
+</ul>
+<p>
+  The user must then be prompted to type an input, and that input 
+  must be stored in the variable <strong>guess</strong> as an integer.
+</p>
+<code>
+  text = input("Take a guess: ")  #prompt and take input from user
+  guess = int(text)  #convert the string input into an integer
+</code>
+<p>
+  Once the guess has been taken, the number of tries must be updated.
+</p>
+<code>
+  tries = tries + 1  #increment number of tries
+</code>
+<p>
+  The problem with the code is that the program will only run once 
+  regardless of whether a correct guess was made or not. Also, the 
+  program cannot tell whether the guess that has been make is correct 
+  or not. To fix these issues conditional statements and iterations 
+  or loops will be introduced .
+</p>
+<h3>
+  Conditional Statements
+</h3>
+<p>
+  These are statements or code commands that are executed when a 
+  specified condition is met. In this case, the condition would 
+  develop from comparing the secrete random selection and the user's 
+  guess. As aforementioned, the user will have to keep guessing till 
+  the guess is correct or the same as the secrete selections made by 
+  the computer. The most common conditional statement is an if/else 
+  statement. In the context of this exercise it will be applies based 
+  on the following pseudo code:
+</p>
+<h4>
+  Conditional pseudo code
+</h4>
+<ul>
+  <li>
+    If the guess is less than 1 or greater than 20, print <q>Out of 
+      range</q>.
+  </li>
+  <li>
+    Else if the guess is less than the secrete random selection 
+    number, print <q>Too low</q>.
+  </li>
+  <li>
+    Else if the guess is higher than the secrete random selection, 
+    print <q>Too high</q>.
+  </li>
+  <li>
+    Else print <q>You got it</q>.
+  </li>
+</ul>
+<p>
+  When the if condition is false, the computer proceeds to evaluate 
+  the <q>else if</q> condition, until it finds a true condition and 
+  execute its content commands, otherwise it will proceed through to 
+  other script sections. The pseudo-code is expressed in python as 
+  shown below.
+</p>
+<code>
+  if guess < 1 or guess > 20:
+    print("The guess is out of range. Try again")
+  elif guess < secrete:
+    print("Too low")
+  elif guess > secrete:
+    print("Too high")
+  else:
+    print("You got it in", tries,"attempts")
 </code>
