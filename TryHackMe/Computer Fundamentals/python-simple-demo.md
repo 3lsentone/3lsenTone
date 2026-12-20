@@ -108,9 +108,9 @@
   or not. To fix these issues conditional statements and iterations 
   or loops will be introduced .
 </p>
-<h3>
+<h2>
   Conditional Statements
-</h3>
+</h2>
 <p>
   These are statements or code commands that are executed when a 
   specified condition is met. In this case, the condition would 
@@ -158,3 +158,33 @@
   else:
     print("You got it in", tries,"attempts")
 </code>
+<p>
+  Now the program is able to check whether the guess matches the 
+  secrete random selection. However, it still needs to offer another 
+  chance for a guess in the event that the initial guesses were 
+  incorrect. This is achieved through using iteration.
+</p>
+<h2>
+  Iterations or Loops
+</h2>
+<P>
+  Loops or iterations are means of executing a program repeatedly. 
+  are used in conjunction with conditional statements to establish 
+  the conditions as to when the iteration should stop. In this case 
+  the <q>while</q> loop will be used. It works as implied by its 
+  name that while a certain condition is true, the loop should 
+  continue iterating. In this case we want the loop to occur as long 
+  as the guess is not equal to the secrete random selection. In 
+  python, this is expressed as follows:
+</P>
+<code>
+  while guess != secrete:
+    code...
+</code>
+<p>
+  This will ensure that the <q>code</q> will always execute as long 
+  as <strong>guess</strong> is not equal to <strong>secrete</strong>.
+  In the section of <q>code</q> we will put all the section of the 
+  code we developed earlier and desire that it should iterate when 
+  another attempt is made to get the correct guess.
+</p>
