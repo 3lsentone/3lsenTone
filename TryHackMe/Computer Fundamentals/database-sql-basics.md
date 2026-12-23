@@ -207,7 +207,7 @@
   Combine filter and sorting
 </h3>
 <code>
-  SELECT * FROM Orders WHERE drink = "Coffee" ORDER BY DESC;
+  SELECT * FROM Orders WHERE drink = "Coffee" ORDER BY price DESC;
 </code>
 <P>
   The above instruction filters and displays drinks from the 
