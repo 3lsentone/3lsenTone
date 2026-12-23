@@ -129,3 +129,88 @@
     Show me the cheapest drink.
   </li>
 </ul>
+<h2>
+  SQL First Query Example
+</h2>
+<p>
+  This example will use a table similar to the above table to 
+  introduce the application of the four concepts of SQL; 
+  SELECT, FROM, WHERE, and ORDER BY. It must be noted that in 
+  this example there are two tables; Orders table (with id, 
+  drink, price, time), and menu table (with drink, price).
+</p>
+<h3>
+  View everyhing in  table
+</h3>
+<code>
+  SELECT * FROM Orders;
+</code>
+<p>
+  This command mean show all that is in the orders table.
+</p>
+<ul>
+  <li>
+    <strong>SELECT</strong>: function that invokes the 
+    selection of the provided argument.
+  </li>
+  <li>
+    <strong>*</strong>: means all columns
+  </li>
+  <li>
+    <strong>FROM</strong>: tells the function where to find the 
+    argument it will carry out its instruction.
+  </li>
+  <li>
+    <strong>Orders</strong>: The place or file, or the table to 
+    carry out the instruction on.
+  </li>
+</ul>
+<h3>
+  Show only specific columns
+</h3>
+<code>
+  SELECT drinks, price FROM Orders;
+</code>
+<p>
+  This command select and displays only the drinks and price 
+  columns in the Orders table.
+</p>
+<ul>
+  <li>
+    <strong>SELECT</strong>: A function to carry out an instruction 
+    on a target argument.
+  </li>
+  <li>
+    <strong>drinks, price</strong>: target arguments, which are two 
+    columns. Note they are separated by a comma.
+  </li>
+  <li>
+    <strong>FROM</strong>: refer to the first instruction
+  </li>
+  <li>
+    <strong>Orders</strong>: refer to the first instruction
+  </li>
+</ul>
+<h3>
+  Filter results (using WHERE)
+</h3>
+<code>
+  SELECT * FROM Orders WHERE drink = "coffee";
+</code>
+<h3>
+  Sort results (Order By)
+</h3>
+<code>
+  SELECT * FROM Orders ORDER BY price;
+</code>
+<h3>
+  Combine filter and sorting
+</h3>
+<code>
+  SELECT * FROM Orders WHERE drink = "Coffee" ORDER BY DESC;
+</code>
+<P>
+  The above instruction filters and displays drinks from the 
+  Orders table that are only coffee, and then sorts then in 
+  descending order.
+</P>
