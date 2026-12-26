@@ -80,10 +80,11 @@
   When data is sent by a host, this layer gets data from layer 3, 
   and this data is called a <strong>packet</strong>. This layer 
   then adds the the MAC addresses on the packet received from layer 
-  3. It is also this layer that is responsible to represent the 
-  data in the format that is suitable for transmission. Lastly, 
-  the purpose of this layer is to transmit data from one node to 
-  another (Hop-to-hop).
+  3. The resulting data from adding layer 2 information on the 
+  packet is called a <strong>frame</strong>. It is also this 
+  layer that is responsible to represent the data in the format 
+  that is suitable for transmission. Lastly, the purpose of this 
+  layer is to transmit data from one node to another (Hop-to-hop).
 </p>
 <p>
   Example devices that fit in layer 2 are; NIC, switches, etc.
@@ -131,3 +132,150 @@
   on this layer is dealt with using IP addresses. Example layer 3 
   devices include Routers.
 </p>
+<h2>
+  Layer 4 - Transport
+</h2>
+<p>
+  In the view of this layer, when data is shared between two hosts it 
+  follows one of the two protocols that are decided based on several 
+  factors;
+</p>
+<ul>
+  <li>
+    TCP (Transmission Control Protocol)
+  </li>
+  <li>
+    UDP (User Datagram Protocol)
+  </li>
+</ul>
+<h3>
+  TCP (Transmission ontrol Protocol)
+</h3>
+<p>
+  Protocol is designed for reliability and guarantee. It reserves a 
+  constant connection between the hosts that share data for the amount 
+  of time it takes for the data to be sent and received. TCP also 
+  incorporates error checking in its design which is how TCP guarantees 
+  that data sent from the small chunks in the session layer (layer 5) 
+  has then been received and reassembled in the same order.
+</p>
+<table>
+  <thead>
+    <tr>
+      <th>
+        TCP Advantages
+      </th>
+      <th>
+        TCP Disadvantages
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        Guarantees the accuracy of data.
+      </td>
+      <td>
+        Requires a reliable connection between the two hosts. If a 
+        a small chunk of data is not received, then the rest of the 
+        chunk of data will not be useable/used.
+      </td>
+    </tr>
+    <tr>
+      <td>
+        Capable of synchronizing two hosts to prevent each other from 
+        being flooded with data.
+      </td>
+      <td>
+        A slow connection can bottleneck another host as the connection 
+        will be reserved on the receiving computer the whole time.
+      </td>
+    </tr>
+    <tr>
+      <td>
+        Performs a lot more processes for reliability.
+      </td>
+      <td>
+        TCP is significantly slower than UDP because more work has to be 
+        done by hosts using this protocol.
+      </td>
+    </tr>
+  </tbody>
+</table>
+<h4>
+  UTC appplication
+</h4>
+<ul>
+  <li>
+    File sharing
+  </li>
+  <li>
+    Internet browsing
+  </li>
+  <li>
+    Sending emails
+  </li>
+  <li>
+    Services that require the data to be accurate and complete.
+  </li>
+</ul>
+<h3>
+  UDP (User Datagram Protocol)
+</h3>
+<p>
+  Data sent by UDP is never confirmed to have reached the receiving 
+  host. There is no synchronization between hosts sharing data.
+</p>
+<table>
+  <thead>
+    <tr>
+      <th>
+        UDP Advantages
+      </th>
+      <th>
+        UDP Disadvantages
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        Much faster than TCP.
+      </td>
+      <td>
+        Does not care whether or not the data is received.
+      </td>
+    </tr>
+    <tr>
+      <td>
+        Leaves the responsibility to the application layer, to 
+        decide if there is any control over how quickly packets are 
+        sent.
+      </td>
+      <td>
+        It is flexible to software developers in this case.
+      </td>
+    </tr>
+    <tr>
+      <td>
+        Does not reserve a continuous connection on a host as TCP.
+      </td>
+      <td>
+        Unstable connection results into terrible experience to the 
+        users.
+      </td>
+    </tr>
+  </tbody>
+</table>
+<h4>
+  UDP applications
+</h4>
+<ul>
+  <li>
+    Applicable where small pieces of data are being sent.
+  </li>
+  <li>
+    Application examples include; DHCP and ARP protocols, and video 
+    stream downloads where some parts of the video can be pixelated.
+  </li>
+</ul>
