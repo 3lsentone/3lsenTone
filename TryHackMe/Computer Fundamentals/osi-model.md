@@ -319,3 +319,17 @@
   Security features occur at this layer, such as data encryption (like 
   HTTPS when visiting a secure site)
 </p>
+<h2>
+  Application
+</h2>
+<p>
+  Most familiar because this is the layer in which protocols and rules 
+  are in place to determine how the user should interact with the data 
+  sent or received.
+</p>
+<p>
+  Here, a software application provides a friendly, GUI (graphic user 
+  interface) for users to interact with the data sent or received. Other 
+  protocols include; DNS (Domain Name System), which is how website 
+  addresses are translated into IP addresses.
+</p>
