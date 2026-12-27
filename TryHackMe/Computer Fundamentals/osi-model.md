@@ -279,3 +279,43 @@
     stream downloads where some parts of the video can be pixelated.
   </li>
 </ul>
+<h2>
+  Layer 5 - Session
+</h2>
+<p>
+  Once data has been correctly translated or formatted by the 
+  presentation layer (layer 6), layer 5 will begin to create and 
+  maintain the connection to the other host for which the data is 
+  destined. When the connection has been established, a session is 
+  created. Whilst the connection is active, so is the session.
+</p>
+<p>
+  The session is also responsible for closing the connection if it has 
+  not been active for a while or has been lost. The session can also 
+  contain checkpoints, where if the data is lost, only the newest 
+  pieces of data are required to be sent, saving bandwidth.
+</p>
+<p>
+  Each session is unique, data cannot travel over different sessions, 
+  but in fact, only across each session instead.
+</p>
+<h2>
+  Layer 6 - Presentation
+</h2>
+<p>
+  This is the layer in which standardization starts to taka place. 
+  Regardless of the software/ application that generates data, the 
+  data still needs to be treated the same way. This is the implication 
+  of standardization.
+</p>
+<p>
+  This layer translates the data to and from the application layer, 
+  layer 7. The receiving computer will understand data sent to a 
+  computer in one format, destined for another format, e.g., am email 
+  sent to a user with different email client, but the email will still 
+  be displayed the same.
+</p>
+<p>
+  Security features occur at this layer, such as data encryption (like 
+  HTTPS when visiting a secure site)
+</p>
