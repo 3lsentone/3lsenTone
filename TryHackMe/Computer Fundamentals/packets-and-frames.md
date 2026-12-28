@@ -471,3 +471,268 @@
   connection. The initial host will also acknowledge the later <q>
     FIN</q> packet. At this point the connection will be closed.
 </p>
+<h2>
+  UDP/IP (User Datagram Protocol/ Internet Protocol)
+</h2>
+<p>
+  It is a stateless protocol that does not require constant connection. 
+  The three-way handshake does not occur with this protocol, nor is 
+  there any synchronization between two hosts.
+</p>
+<p>
+  UDP is used in situations where applications can tolerate loss of 
+  data (such as video streaming or voice chat) or in scenario where 
+  unstable connection is not the end-all.
+</p>
+<table>
+  <thead>
+    <tr>
+      <th>
+        Advantages
+      </th>
+      <th>
+        Disadvantages
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        It is faster than TCP.
+      </td>
+      <td>
+        It does not care whether data reaches intended destination or not.
+      </td>
+    </tr>
+    <tr>
+      <td>
+        Let the application (user software) decide if there is any control 
+        over how quickly packets are sent.
+      </td>
+      <td>
+        This makes it flexible to software developers.
+      </td>
+    </tr>
+    <tr>
+      <td>
+        Does not reserve a continuous connection on a host as with TCP.
+      </td>
+      <td>
+        Unstable connection can result in terrible experience for the user.
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p>
+  There is no process to establish connection, no regard for whether the 
+  data was successfully received by intended recipient, and no guarantee of 
+  transmission.
+</p>
+<p>
+  For this reason, UDP is much simple than TCP. The following are the headers 
+  that are found in a UDP/IP data transfer:
+</p>
+<table>
+  <thead>
+    <tr>
+      <th>
+        Header
+      </th>
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        Time to Live (TTL)
+      </td>
+      <td>
+        This field sets an expiry time for the packet to not clog up 
+        the network if it never manages to reach a host or escape!
+      </td>
+    </tr>
+    <tr>
+      <td>
+        Source Address
+      </td>
+      <td>
+        The IP address of the source host <strong>from</strong> which the 
+        packet is transmitted. This address IP address is also used in 
+        case there is a response meant for the source host in the event 
+        the source host issued a request.
+      </td>
+    </tr>
+    <tr>
+      <td>
+        Destination Address
+      </td>
+      <td>
+        The IP address of the host the packet is being <strong>sent 
+          to</strong>.
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p>
+  UDP is <strong>stateless</strong>, meaning there is no acknowledgement 
+  sent during a connection. The following is an example sequentially 
+  discussing how communication typically happens with UDP connection. 
+  There are two hosts involved (Alice and Bob).
+</p>
+<h3>
+  UDP connection communication
+</h3>
+<ul>
+  <li>
+    Alice: Send request
+  </li>
+  <li>
+    Bob: Responds
+  </li>
+  <li>
+    Alice: Responds
+  </li>
+  <li>
+    Alice: Responds
+  </li>
+  <li>
+    Alice: Responds
+  </li>
+</ul>
+<h2>
+  Ports
+</h2>
+<p>
+  They are essential points on which data can be exchanged. Think of 
+  a harbor and port. Ships that wish to dock at the harbor will have 
+  to go to a port compatible with their dimensions and the facilities 
+  located on the ship. When the ship lines up, it will connect to a 
+  <strong>port</strong> at that harbor. For instance, a cruse liner 
+  will not dock at a port for fishing vessel and vice versa.
+</p>
+<p>
+  Ports enforce what can park and where - if it is not compatible, it 
+  cannot park here. Networking devices also use ports to enforce 
+  strict rules when communicating with one another. Any data sent or 
+  received is done so through ports. Ports are a numerical range: 
+  0-65535.
+</p>
+<p>
+  To manage the large range of ports, applications, software, and 
+  behaviors are associated with a standard set of rules. E.g., by 
+  enforcing that any web browser data is sent over port 80, software 
+  developers can design a web browser such as Google Chrome or 
+  Firefox to interpret the data the same way as another.
+</p>
+<p>
+  This means that all browsers share a common rule: all data is sent 
+  over port 80. How the browser looks and how easy to use, and feel 
+  is up to the designer.
+</p>
+<p>
+  Any port that is within 0-1024 is known as a common port. Below are 
+  some of the other common protocols with their respective ports 
+  numbers:
+</p>
+<table>
+  <thead>
+    <tr>
+      <th>
+        Protocol
+      </th>
+      <th>
+        Port Number
+      </th>
+      <th>
+        Description
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        File Transfer Protocol (FTP)
+      </td>
+      <td>
+        21
+      </td>
+      <td>
+        Protocol used by file-sharing application built on a client-server 
+        model, meaning you can download files from a central location.
+      </td>
+    </tr>
+    <tr>
+      <td>
+        Secure Shell (SSH)
+      </td>
+      <td>
+        22
+      </td>
+      <td>
+        Protocol used to securely login to remote systems via a text-based 
+        interface for management.
+      </td>
+    </tr>
+    <tr>
+      <td>
+        Hyper-Text Transfer Protocol (HTTP)
+      </td>
+      <td>
+        80
+      </td>
+      <td>
+        Protocol powers the world wide web (WWW)! Used by browsers to download 
+        text. images, and videos of the web pages.
+      </td>
+    </tr>
+    <tr>
+      <td>
+        Hyper-Text Transfer Protocol Secure (HTTPS)
+      </td>
+      <td>
+        443
+      </td>
+      <td>
+        Does exactly what HTTP does but securely using encryption.
+      </td>
+    </tr>
+    <tr>
+      <td>
+        Server Message Block (SMB)
+      </td>
+      <td>
+        445
+      </td>
+      <td>
+        Protocol is similar to FTP, however, SMB allows you to share devices 
+        like printers.
+      </td>
+      <tr>
+        <td>
+          Remote Desktop Protocol (RDP)
+        </td>
+        <td>
+          3389
+        </td>
+        <td>
+          Protocol is a secure means of logging into a system using visual 
+          desktop interface (as opposed to using text-based limitations of 
+          the SSH protocol). 
+        </td>
+      </tr>
+    </tr>
+  </tbody>
+</table>
+<p>
+  <strong>Note!</strong>, these protocols above are following the standard, 
+  you can administer the applications that interact with these protocols on 
+  a different port than what is the standard (e.g. running a web server on 
+  8080 instead of 80 standard port.). Note, however, application will 
+  presume that the standard is being followed, so to use a non-standard port 
+  you will have to provide a <strong>colon (:)</strong> along with the port 
+  number you wish to use <strong>(This is interesting given that there is a 
+  user randomly selected port and the server host preselected host, so which 
+  port number could be selected to deviate from the reserved standard?)</strong>. 
+</p>
