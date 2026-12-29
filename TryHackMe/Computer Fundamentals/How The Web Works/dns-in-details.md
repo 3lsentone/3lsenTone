@@ -17,7 +17,7 @@
 </p>
 <ol>
   <li>
-    Root doamin (.)
+    Root domain (.)
   </li>
   <li>
     Top-level domain (.edu, .com, .gov, .mil, .org, etc.)
@@ -132,3 +132,104 @@
     @ TXT "MS=ms12345678"
   </li>
 </ul>
+<h2>
+  Making a request
+</h2>
+<p>
+  What happens when a DNS request is made?
+</p>
+<ol>
+  <li>
+    When you request a domain name. your computer first checks its local cache to see 
+    if it has previously looked up the address recently; if not, a request to your 
+    Recursive DNS Server will be made.
+  </li>
+  <li>
+    A Recursive DNS Server is usually provided by your ISP, but you can choose your 
+    own. This server also has a local cache of recently looked up domain names. If a 
+    result is found locally, it is sent back to your computer, and your request ends 
+    here (this is common for popular and heavily requested services like Google, 
+    Facebook, Twitter). If the request cannot be found locally, a journey begins to 
+    find the correct answer, starting with the internet's root DNS severs.
+  </li>
+  <li>
+    The root servers act as the DNS backbone of the internet; their job is to redirect 
+    you to the correct Top-Level Domain Server, depending on your request. If, e.g., 
+    you request <strong>www.tryhackme.com</strong>, the root server will recognize the 
+    Top-level Domain of <q>.com</q> and refer you to the correct TLD server that deals 
+    with <q>.com</q> addresses.
+  </li>
+  <li>
+    The TLD server holds the record for where to find the authoritative server to 
+    answer the DNS request. The authoritative server is often also known as the 
+    nameserver for the domain. E.g., the name server for <strong>tryhackme.com</strong> 
+    is <strong>kip.ns.cloudflare.com</strong> and <strong>uma.ns.cloudflare.com</strong>. 
+    You will often find multiple nameservers for a domain name to act as a backup in case 
+    one goes down.
+  </li>
+  <li>
+    AN authoritative DNS server is responsible for storing the DNS records for a 
+    particular domain name and where any updates to your domain name DNS records would 
+    be made. Depending on the record type, the DNS record is then sent back to the 
+    Recursive DNS Server, where a local copy will be cached for future requests and then 
+    relayed back to your computer (original client) that made the request. DNS records 
+    all come with a TTL (Time To Live header, recall TCP and UDP) value. <strong>TTL
+    </strong> is the number represented in seconds that the response should be saved for 
+    locally until you have to look it up again. Caching saves on having to make DNS 
+    request every time you communicate with a server.
+  </li>
+</ol>
+<h2>
+  Practical Lab experience
+</h2>
+<p>
+  In this lab DNS requests are made using a CLI (command line interface) to lookup the 
+  records of a web address "website.thm"
+</p>
+<ol>
+  <li>
+    <p>
+      Find the CNAME of "shop.website.thm". Note that 'shop' is the subdomain, 'website' 
+      is the second-level domain, and ".com" is the TLD (top-level domain)
+    </p>
+    <p>
+      To resolve the CNAME run the following command:
+    </p>
+    <code>
+      nslookup --type=cname website.thm
+    </code>
+  </li>
+  <li>
+    <p>
+      Now resolve the TXT record of 'website.thm'
+    </p>
+    <p>
+      Run the following command:
+    </p>
+    <code>
+      nslookup --type=txt website.thm
+    </code>
+  </li>
+  <li>
+    <p>
+      Now resolve the MX record priority value.
+    </p>
+    <p>
+      Run the command:
+    </p>
+    <code>
+      nslookup --type=mx website.thm
+    </code>
+  </li>
+  <li>
+    <p>
+      Now resolve the IP address for A record of <strong>www.website.thm</strong>
+    </p>
+    <p>
+      Run the command:
+    </p>
+    <code>
+      nslookup --type=A website.thm
+    </code>
+  </li>
+</ol>
